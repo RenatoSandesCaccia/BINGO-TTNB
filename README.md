@@ -1,4 +1,4 @@
-Link bingo online: https://stirring-pothos-86d9d6.netlify.app/
+Link bingo online: https://bingo-financiamientoligattnb.netlify.app/
 
 Funcionamiento: 
 -Letra B para BINGO
